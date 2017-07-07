@@ -7,7 +7,6 @@ BDS Framework, un framework simple d'utilisation. Framework développé par Flor
 - Architecture MVC simple
 - Router complet et simple d'utilisation
 - Framework léger et performant
-- Seulement 4 librairies externes utilisées
 - Moteur de templates Twig
 - Mise en place rapide du framework
 
