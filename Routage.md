@@ -4,7 +4,7 @@ Le routage fait référence à la définition de points finaux d’application (
 
 Dans cette version du framework, le routage se réalise à partir de la librairie externe Bramus/router disponible à l’adresse https://github.com/bramus/router.
 
-## Configuration
+## Configuration du routeur
 
 Les fichiers de configurations du framework sont situés dans le dossier config/.  
 La configuration de BDS Framework se fait à l'aide de tableaux PHP.
