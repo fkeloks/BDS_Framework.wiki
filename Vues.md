@@ -24,7 +24,7 @@ Exemple:
 <link rel="stylesheet" href="http://bdsframework/public/css/app.css" type="text/css">
 ```
 
-## path()
+### path()
 _Paramètre1_: Nom d'une route configurée dans le router 
 
 La fonction `path()` permet de générer le lien d'accès à une route de votre site. Le _Paramètre1_ doit être le nom de la route issue du [fichier de configuration du router](https://github.com/fkeloks/BDS_Framework/wiki/Routage#d%C3%A9claration-dune-route). Si aucun nom de route n'est reconnu, la fonction retournera une chaîne de caractère vide ''  
