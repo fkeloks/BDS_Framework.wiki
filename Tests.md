@@ -23,5 +23,4 @@ composer run tests
 Si vous n'avez pas composer, cette commande peux fonctionner également:
 ```
 vendor\bin\kahlan --reporter=verbose --spec=specs
-
 ```
