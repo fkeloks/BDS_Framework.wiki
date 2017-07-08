@@ -13,6 +13,7 @@
 - [Routage](https://github.com/fkeloks/BDS_Framework/wiki/Routage)
 - [Contrôleurs](https://github.com/fkeloks/BDS_Framework/wiki/Contr%C3%B4leurs)
 - [Vues](https://github.com/fkeloks/BDS_Framework/wiki/Vues)
+- [Tests](https://github.com/fkeloks/BDS_Framework/wiki/Tests)
 
 ### Outils
 
