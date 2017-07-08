@@ -19,6 +19,7 @@ Cette classe doit être parente de tout vos contrôleurs. Cette classe vous prop
 
 ### render()
 _Paramètre1_: Nom de la vue  
+_Paramètre2_: Tableau contenant les variables à insérer dans la vue Twig  
 
 Cette fonction permet de rendre une vue via le moteur de template Twig.  
 Utilisation:
