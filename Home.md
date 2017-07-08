@@ -27,5 +27,4 @@ Un .htaccess est intégré à la racine du framework, si vous utilisez Nginx vou
 
 ## License
 
-(FR) BDS Framework est maintenu sous la licence MIT, les termes de la licence sont inscrits dans le fichier LICENCE.  
-(EN) BDS Framework is maintained under the MIT license, the terms of the license are entered in the LICENSE file.
+BDS Framework est maintenu sous la licence MIT, les termes de la licence sont inscrits dans le fichier LICENCE.
