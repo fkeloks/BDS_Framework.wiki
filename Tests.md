@@ -7,7 +7,7 @@ Le framework est encore en période de développement de sa première version. T
 Certaines librairies de tests unitaires sont parfois complexes à mettre en place et à utiliser.  
 Pour delà, BDS Framework utilise la librairie [Kahlan](https://github.com/kahlan/kahlan).
 
-Une documentation de la librairie est disponible à cette adresse : https://github.com/kahlan/kahlan .
+Une documentation de la librairie est disponible à cette adresse : https://github.com/kahlan/kahlan
 
 ## Localisation des tests
 
