@@ -17,4 +17,4 @@
 
 ### Outils
 
-- [DebuBar](https://github.com/fkeloks/BDS_Framework/wiki/DebugBar)
+- [DebugBar](https://github.com/fkeloks/BDS_Framework/wiki/DebugBar)
